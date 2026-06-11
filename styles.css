@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #3b0a24, #7b1e4a, #f2c6d6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff7fb;
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+h1 {
+    color: #7b1e4a;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.tabela {
+    background: #f8dce8;
+    border-radius: 16px;
+    padding: 12px;
+    margin-bottom: 20px;
+    color: #4a1430;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #4a1430;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #d99ab5;
+    border-radius: 12px;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.botoes {
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #7b1e4a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5c1537;
+}
+
+button.limpar {
+    background: #7a7a7a;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 16px;
+    border-radius: 14px;
+    background: #f1e8ed;
+    color: #4a1430;
+    font-weight: bold;
+}
+
+.resultado.sucesso {
+    background: #e5f7e8;
+    color: #226b35;
+}
+
+.resultado.erro {
+    background: #ffe0e0;
+    color: #9b1c1c;
+}

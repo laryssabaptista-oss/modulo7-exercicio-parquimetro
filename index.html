@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="card">
+            <h1>🅿️ Parquímetro Digital</h1>
+            <p class="descricao">
+                Informe o valor pago para calcular seu tempo de permanência e o troco.
+            </p>
+
+            <div class="tabela">
+                <p><strong>R$ 1,00</strong> — 30 minutos</p>
+                <p><strong>R$ 1,75</strong> — 60 minutos</p>
+                <p><strong>R$ 3,00</strong> — 120 minutos</p>
+            </div>
+
+            <label for="valorInserido">Valor inserido:</label>
+            <input type="number" id="valorInserido" placeholder="Ex: 3.00" step="0.01" min="0">
+
+            <div class="botoes">
+                <button onclick="parquimetro.calcular()">Calcular</button>
+                <button class="limpar" onclick="parquimetro.limpar()">Limpar</button>
+            </div>
+
+            <div id="resultado" class="resultado">
+                Aguardando pagamento...
+            </div>
+        </section>
+    </main>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
